@@ -1,0 +1,1001 @@
+experience,education,job_title,location,salary
+1,Bachelor,Software Engineer,Giza,19800.0
+16,Master,Software Engineer,Mansoura,33200.0
+13,Master,Manager,Cairo,40400.0
+9,Bachelor,Manager,Giza,33800.0
+9,Bachelor,Software Engineer,Mansoura,24300.0
+18,Master,Accountant,Mansoura,29100.0
+1,Bachelor,Data Analyst,Giza,18200.0
+14,Master,Data Analyst,Alexandria,29400.0
+4,Bachelor,Software Engineer,Cairo,23000.0
+1,Diploma,Manager,Cairo,24000.0
+11,Diploma,Accountant,Giza,22900.0
+20,Master,Data Analyst,Mansoura,33600.0
+15,Diploma,HR Specialist,Alexandria,20200.0
+15,Bachelor,Software Engineer,Giza,30100.0
+15,Bachelor,Data Analyst,Giza,28100.0
+16,Bachelor,Data Analyst,Cairo,29400.0
+10,Bachelor,Data Analyst,Giza,25300.0
+2,Bachelor,Accountant,Cairo,14000.0
+17,Diploma,Data Analyst,Cairo,29200.0
+9,Master,Software Engineer,Alexandria,27900.0
+10,Master,Accountant,Cairo,24800.0
+7,Bachelor,HR Specialist,Cairo,21300.0
+3,Bachelor,Accountant,Alexandria,16200.0
+19,Bachelor,HR Specialist,Giza,29600.0
+16,Diploma,Accountant,Giza,25200.0
+13,Bachelor,Software Engineer,Cairo,31100.0
+8,PhD,HR Specialist,Cairo,25700.0
+17,PhD,Software Engineer,Giza,40700.0
+11,Master,Accountant,Alexandria,23500.0
+9,Bachelor,Manager,Giza,32700.0
+9,Bachelor,Software Engineer,Alexandria,23600.0
+4,Bachelor,Accountant,Alexandria,16400.0
+1,Bachelor,Data Analyst,Giza,18500.0
+11,Bachelor,HR Specialist,Giza,22000.0
+18,Diploma,HR Specialist,Giza,29400.0
+1,Bachelor,Manager,Cairo,24600.0
+18,Bachelor,Manager,Alexandria,40000.0
+17,Bachelor,HR Specialist,Alexandria,26700.0
+5,Bachelor,Accountant,Giza,17800.0
+13,Master,HR Specialist,Giza,26500.0
+3,PhD,Accountant,Giza,21400.0
+15,Bachelor,Accountant,Alexandria,27300.0
+14,Master,Accountant,Mansoura,28200.0
+7,PhD,Data Analyst,Cairo,28300.0
+1,Diploma,HR Specialist,Giza,12600.0
+20,Bachelor,Manager,Cairo,41900.0
+9,Bachelor,Software Engineer,Giza,28700.0
+18,Diploma,Software Engineer,Cairo,33100.0
+14,Master,HR Specialist,Giza,29200.0
+16,Bachelor,Software Engineer,Giza,37200.0
+15,Bachelor,Manager,Giza,37800.0
+4,Bachelor,HR Specialist,Giza,12800.0
+7,Bachelor,Software Engineer,Mansoura,22500.0
+9,Master,Accountant,Mansoura,23400.0
+10,Diploma,Software Engineer,Cairo,27800.0
+0,Bachelor,Data Analyst,Giza,16900.0
+11,Bachelor,Manager,Mansoura,33400.0
+3,Bachelor,HR Specialist,Alexandria,14900.0
+15,Bachelor,Accountant,Cairo,29300.0
+14,Bachelor,Accountant,Alexandria,26500.0
+19,Diploma,Accountant,Cairo,31400.0
+15,Bachelor,Accountant,Cairo,28000.0
+7,Master,Accountant,Alexandria,22700.0
+20,Bachelor,HR Specialist,Alexandria,29000.0
+8,Bachelor,Software Engineer,Mansoura,23300.0
+6,Bachelor,Data Analyst,Giza,24500.0
+19,Master,Manager,Mansoura,41900.0
+7,Diploma,Software Engineer,Giza,25000.0
+1,Bachelor,HR Specialist,Alexandria,12600.0
+9,Bachelor,HR Specialist,Cairo,20200.0
+16,Bachelor,Data Analyst,Cairo,31400.0
+3,Master,Data Analyst,Mansoura,21400.0
+9,Bachelor,Accountant,Mansoura,19900.0
+2,Master,Software Engineer,Mansoura,18700.0
+14,Master,Data Analyst,Giza,31300.0
+9,Bachelor,Software Engineer,Cairo,30800.0
+6,Master,HR Specialist,Mansoura,17600.0
+4,Bachelor,Manager,Alexandria,24400.0
+11,Master,Accountant,Cairo,29200.0
+14,Bachelor,Data Analyst,Mansoura,27600.0
+19,Bachelor,Data Analyst,Mansoura,31000.0
+9,Bachelor,Manager,Giza,32000.0
+3,Diploma,Accountant,Mansoura,13300.0
+17,Bachelor,Accountant,Mansoura,25500.0
+13,Master,Accountant,Alexandria,28400.0
+14,Bachelor,Accountant,Alexandria,25900.0
+2,Bachelor,HR Specialist,Giza,14700.0
+6,Bachelor,HR Specialist,Mansoura,15600.0
+16,Bachelor,Accountant,Mansoura,25100.0
+17,Diploma,Data Analyst,Mansoura,28900.0
+9,Master,Accountant,Alexandria,21800.0
+16,Bachelor,Accountant,Cairo,26000.0
+17,Bachelor,Software Engineer,Giza,35700.0
+8,Bachelor,Accountant,Giza,21600.0
+18,Diploma,Manager,Mansoura,36900.0
+6,Bachelor,Software Engineer,Alexandria,24500.0
+5,Bachelor,HR Specialist,Alexandria,15500.0
+14,Bachelor,Accountant,Cairo,27800.0
+13,PhD,HR Specialist,Mansoura,26600.0
+2,Bachelor,Accountant,Giza,14600.0
+17,Bachelor,Accountant,Cairo,28800.0
+4,Master,HR Specialist,Mansoura,19100.0
+16,Master,HR Specialist,Cairo,27300.0
+0,Bachelor,Data Analyst,Cairo,17700.0
+16,PhD,Software Engineer,Cairo,36900.0
+16,Master,Accountant,Giza,30200.0
+16,Master,Manager,Cairo,41200.0
+13,Diploma,Accountant,Mansoura,17600.0
+9,Bachelor,Manager,Alexandria,32200.0
+14,Bachelor,Accountant,Giza,25500.0
+5,Bachelor,Data Analyst,Cairo,18400.0
+16,Bachelor,Software Engineer,Giza,35200.0
+11,PhD,HR Specialist,Cairo,30100.0
+9,PhD,Manager,Mansoura,37300.0
+10,Bachelor,Accountant,Giza,23000.0
+11,Bachelor,Data Analyst,Giza,26500.0
+0,Bachelor,Software Engineer,Cairo,22000.0
+2,Bachelor,Software Engineer,Cairo,24300.0
+5,Diploma,HR Specialist,Cairo,17200.0
+2,Diploma,Manager,Cairo,23400.0
+9,Master,Software Engineer,Alexandria,29400.0
+14,Bachelor,Manager,Mansoura,35300.0
+13,PhD,Data Analyst,Mansoura,28000.0
+9,Bachelor,Software Engineer,Giza,28300.0
+17,PhD,Data Analyst,Mansoura,37700.0
+11,Bachelor,Manager,Alexandria,34400.0
+1,Master,Manager,Cairo,30600.0
+16,Diploma,Manager,Cairo,37700.0
+12,Bachelor,Data Analyst,Alexandria,26200.0
+13,Master,Software Engineer,Giza,34300.0
+11,Master,Accountant,Cairo,25200.0
+11,Master,Data Analyst,Mansoura,25000.0
+1,Diploma,Software Engineer,Alexandria,19300.0
+11,Bachelor,HR Specialist,Alexandria,23500.0
+16,Diploma,Software Engineer,Mansoura,27900.0
+6,Diploma,HR Specialist,Mansoura,14900.0
+12,Bachelor,Data Analyst,Mansoura,24700.0
+0,Bachelor,Data Analyst,Giza,17000.0
+7,Master,Data Analyst,Mansoura,23500.0
+9,Master,Data Analyst,Alexandria,27600.0
+20,Bachelor,Data Analyst,Alexandria,33600.0
+4,Master,Data Analyst,Mansoura,22200.0
+5,Diploma,Data Analyst,Cairo,20000.0
+8,Bachelor,Data Analyst,Giza,24600.0
+20,Bachelor,Software Engineer,Cairo,36800.0
+17,Master,Data Analyst,Giza,37500.0
+0,Diploma,Software Engineer,Giza,18200.0
+4,Bachelor,Manager,Mansoura,26700.0
+17,Bachelor,Manager,Mansoura,34900.0
+1,Diploma,HR Specialist,Giza,10200.0
+17,Bachelor,Software Engineer,Giza,36700.0
+5,Master,Accountant,Alexandria,19900.0
+19,Bachelor,HR Specialist,Mansoura,24200.0
+6,Bachelor,Software Engineer,Mansoura,24000.0
+9,Master,HR Specialist,Cairo,22800.0
+13,Bachelor,Manager,Cairo,38800.0
+2,Master,Software Engineer,Alexandria,22700.0
+11,Bachelor,Manager,Giza,34700.0
+10,Bachelor,Software Engineer,Cairo,30800.0
+16,Bachelor,Manager,Cairo,38100.0
+20,Bachelor,HR Specialist,Giza,29000.0
+13,Master,Manager,Giza,38400.0
+8,Bachelor,HR Specialist,Alexandria,19900.0
+8,Diploma,Accountant,Cairo,17200.0
+8,Bachelor,HR Specialist,Alexandria,16200.0
+17,Bachelor,Data Analyst,Alexandria,32000.0
+6,Master,Software Engineer,Giza,26500.0
+3,PhD,Accountant,Cairo,21100.0
+7,Bachelor,Manager,Alexandria,27000.0
+0,Bachelor,Software Engineer,Alexandria,17500.0
+2,Diploma,Software Engineer,Giza,19300.0
+1,Bachelor,Manager,Giza,26800.0
+16,PhD,Data Analyst,Alexandria,33700.0
+15,Bachelor,Accountant,Giza,29500.0
+14,Bachelor,Manager,Giza,36100.0
+9,Bachelor,Data Analyst,Giza,23600.0
+15,Master,Software Engineer,Giza,37800.0
+3,Bachelor,Accountant,Alexandria,15500.0
+18,Diploma,Accountant,Giza,26900.0
+10,Bachelor,HR Specialist,Giza,21300.0
+19,Diploma,Accountant,Alexandria,29600.0
+3,Bachelor,HR Specialist,Giza,17400.0
+10,Diploma,Software Engineer,Cairo,25800.0
+14,Bachelor,HR Specialist,Mansoura,22500.0
+10,Bachelor,Software Engineer,Cairo,29100.0
+9,Bachelor,Manager,Alexandria,30100.0
+3,Bachelor,Software Engineer,Giza,22100.0
+8,PhD,Data Analyst,Cairo,29200.0
+5,Master,HR Specialist,Cairo,21700.0
+6,Bachelor,Manager,Mansoura,29200.0
+14,Bachelor,HR Specialist,Giza,24600.0
+13,Master,Software Engineer,Giza,33400.0
+12,Bachelor,Software Engineer,Alexandria,30300.0
+7,Bachelor,HR Specialist,Cairo,18400.0
+20,Master,Software Engineer,Alexandria,39900.0
+1,Bachelor,HR Specialist,Giza,13300.0
+7,Bachelor,Accountant,Alexandria,17300.0
+2,Bachelor,Manager,Cairo,25400.0
+7,Bachelor,Manager,Mansoura,30500.0
+20,Bachelor,Accountant,Cairo,31800.0
+7,Bachelor,Manager,Alexandria,32300.0
+19,Bachelor,Manager,Alexandria,39800.0
+10,Bachelor,Software Engineer,Giza,28900.0
+14,Master,HR Specialist,Cairo,31700.0
+9,Bachelor,Accountant,Giza,20000.0
+5,Bachelor,Software Engineer,Mansoura,18700.0
+16,Master,Manager,Mansoura,40800.0
+20,Master,Manager,Mansoura,41300.0
+5,Bachelor,Data Analyst,Cairo,21500.0
+16,Bachelor,Accountant,Alexandria,26000.0
+5,PhD,Manager,Cairo,34900.0
+15,Bachelor,Accountant,Alexandria,24600.0
+16,Master,Accountant,Giza,30100.0
+9,Master,Manager,Alexandria,34800.0
+15,Master,Data Analyst,Alexandria,30000.0
+5,Bachelor,Accountant,Mansoura,14400.0
+1,Bachelor,HR Specialist,Giza,12900.0
+2,Diploma,Data Analyst,Giza,14200.0
+9,Bachelor,Manager,Alexandria,31000.0
+18,PhD,Data Analyst,Cairo,38400.0
+2,Bachelor,Software Engineer,Cairo,21200.0
+9,Bachelor,Accountant,Alexandria,20200.0
+14,Diploma,Software Engineer,Mansoura,27600.0
+4,PhD,Software Engineer,Alexandria,26100.0
+15,Diploma,Software Engineer,Mansoura,29500.0
+6,Diploma,Software Engineer,Cairo,25600.0
+16,Bachelor,Data Analyst,Giza,30200.0
+12,Diploma,Accountant,Alexandria,22000.0
+11,Bachelor,Software Engineer,Giza,29000.0
+3,Bachelor,Manager,Cairo,28200.0
+9,Bachelor,Manager,Cairo,35400.0
+17,Diploma,Accountant,Mansoura,25100.0
+0,Diploma,Software Engineer,Alexandria,13800.0
+15,Bachelor,HR Specialist,Giza,26700.0
+10,Diploma,Data Analyst,Giza,25300.0
+15,Bachelor,Data Analyst,Cairo,30200.0
+13,Bachelor,Accountant,Mansoura,24200.0
+9,Bachelor,Manager,Cairo,32100.0
+6,Bachelor,Manager,Mansoura,25200.0
+13,Bachelor,HR Specialist,Cairo,24900.0
+2,Diploma,Accountant,Giza,10700.0
+12,Diploma,Accountant,Giza,21900.0
+1,Master,Manager,Mansoura,27300.0
+13,Diploma,Data Analyst,Cairo,23800.0
+13,Bachelor,Software Engineer,Giza,29300.0
+1,Bachelor,Manager,Giza,23900.0
+15,Bachelor,Software Engineer,Giza,32900.0
+8,Bachelor,HR Specialist,Cairo,19700.0
+16,Master,HR Specialist,Mansoura,29000.0
+0,Master,Accountant,Giza,17400.0
+3,Bachelor,Accountant,Giza,16900.0
+10,Bachelor,Software Engineer,Giza,28700.0
+3,Bachelor,HR Specialist,Mansoura,13300.0
+6,Bachelor,Accountant,Giza,17600.0
+13,Bachelor,Accountant,Giza,26500.0
+3,Bachelor,HR Specialist,Giza,13500.0
+14,Bachelor,HR Specialist,Giza,26400.0
+2,Master,HR Specialist,Cairo,19100.0
+3,Diploma,Data Analyst,Alexandria,16500.0
+12,Bachelor,Data Analyst,Cairo,27500.0
+16,Bachelor,Data Analyst,Cairo,32000.0
+3,Bachelor,Data Analyst,Cairo,15400.0
+6,Diploma,Software Engineer,Giza,23400.0
+19,Diploma,Manager,Mansoura,36900.0
+20,Master,Data Analyst,Alexandria,35900.0
+12,Diploma,Software Engineer,Mansoura,26900.0
+9,Bachelor,Software Engineer,Giza,27500.0
+7,Diploma,Software Engineer,Mansoura,19600.0
+12,Diploma,HR Specialist,Cairo,21600.0
+12,Bachelor,Manager,Alexandria,34400.0
+6,Bachelor,HR Specialist,Mansoura,15600.0
+0,Bachelor,Data Analyst,Alexandria,15700.0
+3,Bachelor,Software Engineer,Mansoura,21300.0
+20,Master,Data Analyst,Giza,35400.0
+8,Diploma,Accountant,Cairo,19500.0
+10,Master,Manager,Mansoura,35400.0
+9,Bachelor,HR Specialist,Cairo,18500.0
+16,Bachelor,Accountant,Mansoura,25700.0
+1,Master,Manager,Alexandria,26000.0
+1,Master,Software Engineer,Mansoura,19800.0
+5,Bachelor,HR Specialist,Giza,15600.0
+10,Master,Software Engineer,Mansoura,28200.0
+14,Bachelor,Manager,Cairo,40400.0
+10,Bachelor,HR Specialist,Giza,19600.0
+9,PhD,Data Analyst,Cairo,28300.0
+19,Bachelor,Data Analyst,Mansoura,29100.0
+3,Master,HR Specialist,Alexandria,19300.0
+12,Bachelor,Accountant,Mansoura,21100.0
+11,Master,HR Specialist,Mansoura,22400.0
+9,Bachelor,HR Specialist,Giza,20000.0
+16,Bachelor,Data Analyst,Cairo,30000.0
+5,Bachelor,Data Analyst,Mansoura,18100.0
+20,Bachelor,Accountant,Giza,35200.0
+6,Diploma,Accountant,Cairo,19500.0
+11,Diploma,HR Specialist,Mansoura,16600.0
+10,Bachelor,Software Engineer,Mansoura,27000.0
+17,Diploma,Accountant,Giza,25600.0
+9,Bachelor,Manager,Mansoura,27400.0
+5,Bachelor,Data Analyst,Cairo,23000.0
+0,Bachelor,Manager,Cairo,26700.0
+7,Bachelor,Software Engineer,Giza,27400.0
+17,Bachelor,Accountant,Alexandria,27100.0
+0,Master,Software Engineer,Cairo,22200.0
+18,Bachelor,Accountant,Cairo,31300.0
+11,Diploma,HR Specialist,Alexandria,20000.0
+2,Diploma,Accountant,Mansoura,10200.0
+6,Bachelor,Accountant,Alexandria,15500.0
+11,Bachelor,HR Specialist,Mansoura,20100.0
+6,Bachelor,HR Specialist,Mansoura,17000.0
+2,PhD,Manager,Alexandria,28500.0
+13,Diploma,Data Analyst,Alexandria,26200.0
+14,Diploma,Data Analyst,Mansoura,25100.0
+2,PhD,Manager,Giza,32400.0
+5,Bachelor,Accountant,Cairo,19800.0
+5,Diploma,Data Analyst,Mansoura,15500.0
+13,Master,Manager,Giza,36300.0
+15,Master,Software Engineer,Mansoura,32200.0
+15,Bachelor,Accountant,Giza,28300.0
+19,Bachelor,Accountant,Mansoura,27300.0
+16,Bachelor,HR Specialist,Cairo,26400.0
+6,Diploma,HR Specialist,Alexandria,12200.0
+2,Bachelor,HR Specialist,Giza,16900.0
+12,Bachelor,Software Engineer,Giza,31500.0
+19,Bachelor,Software Engineer,Giza,37800.0
+20,Master,Data Analyst,Mansoura,36000.0
+4,Diploma,Software Engineer,Giza,22000.0
+4,Bachelor,HR Specialist,Mansoura,13200.0
+0,Bachelor,Accountant,Giza,13300.0
+2,Master,Accountant,Cairo,17700.0
+11,Bachelor,Manager,Mansoura,35900.0
+11,Bachelor,Software Engineer,Cairo,30700.0
+7,Bachelor,Manager,Giza,30100.0
+6,Bachelor,Accountant,Mansoura,17100.0
+17,Bachelor,Manager,Mansoura,35800.0
+9,Bachelor,HR Specialist,Mansoura,20400.0
+16,Bachelor,Accountant,Giza,26900.0
+20,Master,Data Analyst,Mansoura,35300.0
+6,PhD,HR Specialist,Giza,24500.0
+4,Bachelor,Manager,Alexandria,27700.0
+20,Bachelor,Manager,Alexandria,41600.0
+13,Diploma,Data Analyst,Cairo,26700.0
+6,Master,Accountant,Giza,21300.0
+13,Bachelor,HR Specialist,Giza,23300.0
+10,Bachelor,Software Engineer,Giza,27800.0
+19,Diploma,Data Analyst,Giza,33800.0
+5,Master,Software Engineer,Alexandria,25300.0
+20,Bachelor,Software Engineer,Cairo,36800.0
+19,Bachelor,HR Specialist,Cairo,29300.0
+3,Diploma,HR Specialist,Mansoura,12400.0
+3,PhD,Software Engineer,Giza,28200.0
+11,Bachelor,HR Specialist,Alexandria,22200.0
+0,Bachelor,Manager,Alexandria,23100.0
+6,Master,HR Specialist,Alexandria,20300.0
+9,Master,Software Engineer,Giza,29100.0
+20,Bachelor,Manager,Giza,42100.0
+20,Bachelor,Data Analyst,Mansoura,33500.0
+3,Bachelor,HR Specialist,Mansoura,14000.0
+18,Master,Manager,Giza,41700.0
+1,Bachelor,HR Specialist,Alexandria,11100.0
+15,Bachelor,Data Analyst,Mansoura,27700.0
+17,Bachelor,Manager,Cairo,42900.0
+18,Bachelor,Software Engineer,Mansoura,30300.0
+4,Master,HR Specialist,Giza,19000.0
+18,Bachelor,Manager,Mansoura,36100.0
+2,Diploma,HR Specialist,Alexandria,10300.0
+10,Master,Software Engineer,Mansoura,28000.0
+9,Master,Software Engineer,Cairo,30000.0
+6,Master,Accountant,Cairo,21100.0
+0,Diploma,Data Analyst,Mansoura,12000.0
+16,Bachelor,HR Specialist,Alexandria,25100.0
+7,Bachelor,Manager,Alexandria,27600.0
+13,Diploma,Accountant,Cairo,24900.0
+8,PhD,Accountant,Cairo,27300.0
+7,Bachelor,Data Analyst,Mansoura,21600.0
+18,Bachelor,Software Engineer,Giza,33400.0
+1,Master,Data Analyst,Alexandria,19300.0
+15,Bachelor,Data Analyst,Giza,31000.0
+15,Bachelor,Data Analyst,Giza,28500.0
+7,Bachelor,Manager,Cairo,31300.0
+5,Bachelor,Accountant,Mansoura,15300.0
+0,Bachelor,Manager,Mansoura,24800.0
+19,Bachelor,Software Engineer,Cairo,40000.0
+19,Master,Manager,Giza,41600.0
+5,Bachelor,Manager,Alexandria,31700.0
+0,Bachelor,Software Engineer,Giza,18100.0
+2,Bachelor,Accountant,Alexandria,15800.0
+1,Bachelor,Software Engineer,Giza,21900.0
+17,Diploma,Software Engineer,Cairo,31800.0
+18,Bachelor,Accountant,Giza,30400.0
+3,Bachelor,Software Engineer,Alexandria,21000.0
+15,Bachelor,Accountant,Cairo,28300.0
+3,PhD,Data Analyst,Mansoura,22000.0
+7,Bachelor,Software Engineer,Cairo,28100.0
+12,Diploma,HR Specialist,Cairo,21900.0
+15,Master,Accountant,Alexandria,28200.0
+18,Master,Software Engineer,Alexandria,38800.0
+0,Bachelor,Data Analyst,Giza,17400.0
+4,Bachelor,Manager,Giza,29200.0
+5,Bachelor,HR Specialist,Cairo,16500.0
+6,Bachelor,Software Engineer,Alexandria,22300.0
+20,Bachelor,Manager,Giza,41600.0
+16,Bachelor,Manager,Cairo,38500.0
+6,Diploma,HR Specialist,Giza,17100.0
+20,Bachelor,Manager,Mansoura,41500.0
+10,PhD,Accountant,Giza,27300.0
+10,Bachelor,Accountant,Mansoura,22100.0
+9,Bachelor,Accountant,Giza,23700.0
+3,Diploma,Software Engineer,Cairo,21100.0
+19,Bachelor,Software Engineer,Giza,35400.0
+0,Bachelor,Data Analyst,Giza,18900.0
+3,Master,HR Specialist,Cairo,18100.0
+4,Master,Manager,Alexandria,29800.0
+5,Master,Accountant,Giza,20000.0
+2,PhD,HR Specialist,Alexandria,17000.0
+0,PhD,Data Analyst,Giza,19300.0
+14,PhD,Data Analyst,Giza,35000.0
+20,Diploma,Software Engineer,Giza,34300.0
+2,Diploma,Manager,Cairo,29400.0
+6,Bachelor,HR Specialist,Alexandria,15300.0
+10,Bachelor,Accountant,Cairo,21100.0
+19,Diploma,Data Analyst,Alexandria,31400.0
+14,Master,Software Engineer,Mansoura,34400.0
+16,Bachelor,Software Engineer,Mansoura,31500.0
+12,Bachelor,Accountant,Giza,25200.0
+8,Bachelor,Software Engineer,Giza,23900.0
+4,Bachelor,Manager,Mansoura,24600.0
+18,Bachelor,Data Analyst,Giza,31100.0
+16,Master,Manager,Giza,38600.0
+0,Bachelor,Software Engineer,Mansoura,17200.0
+15,Bachelor,Accountant,Mansoura,21100.0
+1,Bachelor,Accountant,Mansoura,9900.0
+15,Bachelor,Software Engineer,Cairo,32700.0
+17,Bachelor,Accountant,Mansoura,25100.0
+2,Master,Accountant,Cairo,18900.0
+9,Master,Accountant,Alexandria,23600.0
+2,Bachelor,Software Engineer,Mansoura,20100.0
+11,Master,Accountant,Alexandria,26000.0
+19,Diploma,Software Engineer,Mansoura,33800.0
+1,Master,Manager,Giza,27900.0
+8,Diploma,Manager,Giza,30200.0
+20,Bachelor,Manager,Giza,43300.0
+6,Master,HR Specialist,Giza,20600.0
+2,Bachelor,Data Analyst,Alexandria,16700.0
+10,Bachelor,Accountant,Giza,22000.0
+10,Bachelor,Manager,Alexandria,31300.0
+13,Bachelor,Software Engineer,Giza,31800.0
+6,Bachelor,Accountant,Giza,18800.0
+20,Master,Data Analyst,Cairo,36500.0
+10,Master,Software Engineer,Alexandria,29000.0
+6,Bachelor,Data Analyst,Mansoura,17600.0
+20,Bachelor,Data Analyst,Mansoura,33500.0
+19,Bachelor,HR Specialist,Giza,29700.0
+10,Bachelor,Data Analyst,Giza,24200.0
+0,Bachelor,Accountant,Alexandria,13700.0
+12,Master,Manager,Alexandria,36000.0
+11,Master,Manager,Cairo,35300.0
+3,Master,Software Engineer,Alexandria,25200.0
+13,Bachelor,HR Specialist,Cairo,23900.0
+17,Bachelor,Manager,Cairo,39700.0
+2,Bachelor,Accountant,Alexandria,14400.0
+15,Bachelor,Data Analyst,Cairo,32200.0
+2,Bachelor,Manager,Giza,26300.0
+15,Diploma,Manager,Alexandria,33200.0
+8,Diploma,HR Specialist,Alexandria,17500.0
+0,PhD,Accountant,Giza,17800.0
+20,Bachelor,Software Engineer,Cairo,40800.0
+3,PhD,Data Analyst,Mansoura,21700.0
+12,Bachelor,Accountant,Mansoura,18400.0
+3,Bachelor,Data Analyst,Mansoura,17200.0
+19,Bachelor,Manager,Alexandria,43500.0
+15,Bachelor,Accountant,Giza,29400.0
+16,Diploma,Software Engineer,Mansoura,32100.0
+9,Diploma,Software Engineer,Giza,24100.0
+9,Master,Manager,Cairo,37000.0
+13,Bachelor,Accountant,Mansoura,21600.0
+16,Bachelor,Accountant,Giza,28200.0
+17,Bachelor,Data Analyst,Mansoura,27400.0
+0,Bachelor,Data Analyst,Giza,15500.0
+13,Bachelor,Data Analyst,Mansoura,24700.0
+2,Bachelor,Software Engineer,Alexandria,21600.0
+6,PhD,Software Engineer,Giza,31100.0
+17,Master,Accountant,Giza,31700.0
+5,Bachelor,Software Engineer,Mansoura,19500.0
+16,Bachelor,Accountant,Cairo,27900.0
+9,Bachelor,Data Analyst,Giza,23500.0
+4,Master,HR Specialist,Giza,19900.0
+7,Bachelor,Accountant,Alexandria,20600.0
+11,Diploma,Manager,Giza,34000.0
+16,Bachelor,Data Analyst,Alexandria,28800.0
+12,Master,Software Engineer,Giza,28700.0
+19,Bachelor,HR Specialist,Cairo,27400.0
+18,Master,Software Engineer,Cairo,40800.0
+15,Master,Accountant,Alexandria,27900.0
+12,Bachelor,Software Engineer,Giza,29200.0
+6,Master,Manager,Giza,34900.0
+8,Bachelor,Data Analyst,Alexandria,24600.0
+2,Bachelor,HR Specialist,Giza,14300.0
+7,Diploma,Data Analyst,Giza,20400.0
+19,PhD,HR Specialist,Cairo,34900.0
+8,Bachelor,Data Analyst,Giza,24000.0
+2,Diploma,HR Specialist,Alexandria,13700.0
+13,Bachelor,Software Engineer,Alexandria,30800.0
+20,Diploma,Accountant,Mansoura,28100.0
+18,Bachelor,Accountant,Mansoura,29000.0
+5,Bachelor,HR Specialist,Cairo,15700.0
+9,Bachelor,Manager,Giza,33700.0
+11,Master,Manager,Giza,36500.0
+5,Bachelor,Manager,Alexandria,24200.0
+5,Bachelor,HR Specialist,Giza,13800.0
+4,Bachelor,Accountant,Mansoura,13100.0
+20,Bachelor,Manager,Giza,43300.0
+15,Bachelor,Data Analyst,Alexandria,29200.0
+17,Bachelor,HR Specialist,Cairo,28600.0
+17,PhD,HR Specialist,Mansoura,33200.0
+20,Bachelor,Accountant,Mansoura,27100.0
+2,Bachelor,Manager,Mansoura,23800.0
+18,Bachelor,HR Specialist,Giza,29200.0
+1,Master,Manager,Cairo,27300.0
+9,Diploma,Software Engineer,Alexandria,24600.0
+12,Bachelor,Manager,Giza,32900.0
+7,Master,Manager,Mansoura,32900.0
+3,Bachelor,Accountant,Alexandria,14200.0
+4,PhD,Manager,Alexandria,35100.0
+17,Bachelor,HR Specialist,Mansoura,25300.0
+6,Bachelor,Accountant,Mansoura,17900.0
+6,Bachelor,Accountant,Giza,18800.0
+19,Master,HR Specialist,Cairo,32600.0
+3,Bachelor,HR Specialist,Cairo,14800.0
+19,Bachelor,HR Specialist,Giza,29800.0
+19,Bachelor,HR Specialist,Alexandria,29100.0
+12,Bachelor,Accountant,Cairo,23600.0
+3,Bachelor,HR Specialist,Cairo,15500.0
+3,Bachelor,HR Specialist,Alexandria,13300.0
+5,Master,Manager,Mansoura,32400.0
+12,Bachelor,HR Specialist,Cairo,23700.0
+3,Bachelor,HR Specialist,Alexandria,16500.0
+9,Bachelor,HR Specialist,Cairo,20800.0
+2,Bachelor,HR Specialist,Alexandria,13700.0
+11,Bachelor,Data Analyst,Mansoura,21900.0
+0,Diploma,Manager,Mansoura,19300.0
+14,Diploma,Software Engineer,Alexandria,29400.0
+1,Bachelor,Data Analyst,Alexandria,18800.0
+4,Bachelor,HR Specialist,Mansoura,13900.0
+3,Bachelor,Software Engineer,Alexandria,23300.0
+17,Diploma,HR Specialist,Giza,26800.0
+1,Bachelor,Software Engineer,Mansoura,20300.0
+9,Bachelor,Data Analyst,Alexandria,23500.0
+12,Master,Manager,Mansoura,38900.0
+10,Master,Accountant,Alexandria,23300.0
+14,Bachelor,Software Engineer,Mansoura,28500.0
+16,Bachelor,Data Analyst,Cairo,29600.0
+8,Diploma,Data Analyst,Cairo,25700.0
+17,Bachelor,Manager,Cairo,41500.0
+6,Diploma,Software Engineer,Alexandria,21400.0
+20,Bachelor,Data Analyst,Alexandria,35400.0
+10,Bachelor,Data Analyst,Cairo,27000.0
+15,Master,Software Engineer,Cairo,38900.0
+18,Bachelor,Accountant,Mansoura,24900.0
+16,Bachelor,HR Specialist,Mansoura,24000.0
+17,Bachelor,Data Analyst,Alexandria,30100.0
+11,PhD,HR Specialist,Giza,24400.0
+0,Bachelor,HR Specialist,Giza,14100.0
+10,Bachelor,Data Analyst,Cairo,25600.0
+3,Bachelor,Software Engineer,Cairo,23800.0
+18,Bachelor,Software Engineer,Mansoura,36700.0
+4,PhD,Accountant,Giza,21600.0
+4,Bachelor,Data Analyst,Alexandria,18500.0
+5,Bachelor,HR Specialist,Alexandria,16200.0
+13,Diploma,Software Engineer,Giza,30700.0
+11,Bachelor,Accountant,Cairo,23000.0
+19,Master,Software Engineer,Alexandria,37200.0
+8,Bachelor,Manager,Cairo,33800.0
+5,Bachelor,Software Engineer,Giza,24600.0
+1,Master,Accountant,Mansoura,11300.0
+0,Master,Manager,Alexandria,24200.0
+7,Bachelor,Software Engineer,Mansoura,25600.0
+19,Bachelor,Software Engineer,Cairo,37700.0
+10,Bachelor,Manager,Cairo,32900.0
+18,Bachelor,Manager,Giza,40400.0
+2,Bachelor,HR Specialist,Giza,14300.0
+1,Bachelor,Manager,Cairo,27000.0
+17,Master,Software Engineer,Mansoura,32800.0
+2,Master,Accountant,Cairo,17000.0
+1,Master,Accountant,Alexandria,16300.0
+8,PhD,Software Engineer,Alexandria,30600.0
+19,Bachelor,Accountant,Alexandria,30500.0
+14,Master,Data Analyst,Cairo,30300.0
+2,Master,Software Engineer,Giza,24300.0
+17,Bachelor,Software Engineer,Alexandria,35400.0
+17,Bachelor,Manager,Giza,40500.0
+16,Bachelor,HR Specialist,Alexandria,26100.0
+18,Bachelor,Accountant,Cairo,30100.0
+5,Bachelor,Manager,Cairo,28200.0
+20,Bachelor,Data Analyst,Alexandria,33400.0
+6,Bachelor,Accountant,Alexandria,19800.0
+16,Bachelor,Accountant,Cairo,28200.0
+12,Bachelor,Accountant,Mansoura,20500.0
+16,Master,Data Analyst,Cairo,33200.0
+13,Master,Accountant,Mansoura,25500.0
+13,Bachelor,Software Engineer,Alexandria,29600.0
+12,Diploma,Data Analyst,Mansoura,23500.0
+16,Bachelor,Software Engineer,Mansoura,32200.0
+15,Master,HR Specialist,Giza,29800.0
+2,Master,Software Engineer,Mansoura,23400.0
+17,Diploma,Manager,Cairo,39800.0
+11,Master,HR Specialist,Giza,23500.0
+6,Diploma,Accountant,Cairo,16000.0
+10,Bachelor,Software Engineer,Giza,28400.0
+20,PhD,Software Engineer,Mansoura,39300.0
+18,Bachelor,Software Engineer,Giza,34000.0
+17,Bachelor,Data Analyst,Cairo,31600.0
+9,Bachelor,Software Engineer,Giza,26900.0
+16,Bachelor,Software Engineer,Mansoura,30400.0
+8,Master,HR Specialist,Alexandria,20700.0
+14,PhD,Software Engineer,Alexandria,37900.0
+13,Diploma,Data Analyst,Giza,26500.0
+5,Diploma,HR Specialist,Giza,18700.0
+5,Master,Data Analyst,Alexandria,22800.0
+1,Bachelor,Data Analyst,Alexandria,16000.0
+2,Master,HR Specialist,Mansoura,14300.0
+9,Bachelor,Manager,Alexandria,32000.0
+10,Diploma,Accountant,Mansoura,18700.0
+3,Master,Accountant,Mansoura,19300.0
+8,Bachelor,Data Analyst,Cairo,22900.0
+12,Bachelor,Manager,Giza,36600.0
+4,Bachelor,Software Engineer,Giza,23400.0
+7,Bachelor,Software Engineer,Cairo,23900.0
+7,Bachelor,Accountant,Cairo,21500.0
+10,Bachelor,Manager,Mansoura,32900.0
+7,PhD,Manager,Giza,34500.0
+15,PhD,Data Analyst,Cairo,35500.0
+6,Bachelor,Data Analyst,Giza,19300.0
+9,Diploma,HR Specialist,Giza,16700.0
+7,Bachelor,Software Engineer,Cairo,27900.0
+3,PhD,Manager,Cairo,32000.0
+14,Bachelor,Data Analyst,Mansoura,24900.0
+4,Bachelor,Data Analyst,Mansoura,17900.0
+6,Bachelor,Data Analyst,Giza,21100.0
+16,Diploma,HR Specialist,Alexandria,23200.0
+19,Bachelor,Software Engineer,Mansoura,35200.0
+14,Bachelor,Software Engineer,Mansoura,27900.0
+19,Master,Manager,Cairo,43200.0
+17,Master,Manager,Mansoura,40000.0
+10,Master,Data Analyst,Cairo,30000.0
+16,Bachelor,Manager,Cairo,41300.0
+6,Bachelor,Data Analyst,Giza,20900.0
+9,Bachelor,Software Engineer,Alexandria,28000.0
+11,Master,Software Engineer,Cairo,31200.0
+20,Bachelor,Manager,Giza,45200.0
+17,Master,Software Engineer,Giza,35600.0
+10,Diploma,HR Specialist,Giza,21500.0
+13,Master,HR Specialist,Mansoura,23200.0
+4,Diploma,Data Analyst,Giza,21100.0
+16,Bachelor,Data Analyst,Cairo,32300.0
+11,Bachelor,Software Engineer,Cairo,28400.0
+11,Diploma,Data Analyst,Cairo,24100.0
+16,Diploma,Data Analyst,Cairo,30600.0
+13,Diploma,Manager,Alexandria,34800.0
+1,Bachelor,Accountant,Giza,14300.0
+6,Master,Data Analyst,Giza,24500.0
+3,Diploma,Data Analyst,Mansoura,15800.0
+15,Bachelor,Data Analyst,Alexandria,29200.0
+0,Master,Manager,Cairo,25600.0
+4,Bachelor,Manager,Giza,26900.0
+12,Diploma,Data Analyst,Giza,25700.0
+14,Master,Data Analyst,Mansoura,30900.0
+10,Master,Data Analyst,Giza,30400.0
+18,Bachelor,HR Specialist,Cairo,30400.0
+19,Master,Data Analyst,Alexandria,35500.0
+2,Diploma,Accountant,Giza,14400.0
+20,Bachelor,HR Specialist,Cairo,30000.0
+12,Bachelor,HR Specialist,Alexandria,22100.0
+13,Bachelor,Data Analyst,Cairo,27500.0
+1,Master,HR Specialist,Mansoura,11500.0
+13,Bachelor,Software Engineer,Mansoura,29200.0
+15,Master,Data Analyst,Giza,32800.0
+12,Bachelor,Accountant,Alexandria,24300.0
+1,Bachelor,Software Engineer,Alexandria,20200.0
+10,Bachelor,Data Analyst,Alexandria,24900.0
+19,Bachelor,Software Engineer,Cairo,37900.0
+15,Master,Software Engineer,Giza,35400.0
+2,Diploma,HR Specialist,Cairo,13400.0
+20,Diploma,Accountant,Alexandria,27400.0
+20,Bachelor,Data Analyst,Cairo,35600.0
+3,Bachelor,Manager,Alexandria,27200.0
+16,Master,HR Specialist,Alexandria,27400.0
+8,Bachelor,HR Specialist,Mansoura,17300.0
+12,PhD,Manager,Giza,39400.0
+9,Diploma,Manager,Cairo,30300.0
+16,Bachelor,HR Specialist,Alexandria,24200.0
+20,Bachelor,Data Analyst,Cairo,36900.0
+16,Bachelor,Software Engineer,Cairo,36000.0
+19,Master,HR Specialist,Mansoura,30400.0
+19,PhD,Accountant,Mansoura,36100.0
+1,Master,Accountant,Alexandria,15600.0
+5,Bachelor,Software Engineer,Mansoura,26000.0
+15,Bachelor,Accountant,Cairo,27200.0
+12,Bachelor,Data Analyst,Cairo,28200.0
+1,Bachelor,Accountant,Giza,13800.0
+1,Bachelor,Software Engineer,Cairo,21500.0
+10,Bachelor,HR Specialist,Mansoura,20300.0
+12,Bachelor,Accountant,Cairo,24600.0
+3,Master,Accountant,Alexandria,20400.0
+3,Bachelor,Manager,Mansoura,25100.0
+2,Diploma,Manager,Alexandria,23700.0
+11,Diploma,Data Analyst,Cairo,23500.0
+0,Bachelor,HR Specialist,Giza,13100.0
+12,Bachelor,Software Engineer,Alexandria,29100.0
+9,Bachelor,Data Analyst,Mansoura,21200.0
+9,Bachelor,Manager,Giza,31400.0
+14,Master,Accountant,Giza,32600.0
+10,Master,Manager,Mansoura,33100.0
+15,Bachelor,Manager,Mansoura,33300.0
+16,Bachelor,Accountant,Giza,26900.0
+19,Bachelor,Software Engineer,Cairo,37000.0
+16,Bachelor,Accountant,Alexandria,27700.0
+10,Bachelor,Accountant,Mansoura,20800.0
+10,Bachelor,Accountant,Mansoura,21000.0
+4,Bachelor,Software Engineer,Giza,22100.0
+12,Diploma,Accountant,Cairo,23300.0
+2,Diploma,Software Engineer,Alexandria,17000.0
+19,Bachelor,Data Analyst,Mansoura,30200.0
+17,Master,Software Engineer,Mansoura,33400.0
+2,Bachelor,Manager,Cairo,25000.0
+16,Bachelor,HR Specialist,Giza,28500.0
+2,Master,Manager,Giza,29800.0
+15,Bachelor,HR Specialist,Cairo,28000.0
+1,Bachelor,Data Analyst,Mansoura,15000.0
+10,Master,Accountant,Cairo,26700.0
+13,Diploma,Software Engineer,Alexandria,25600.0
+15,Bachelor,Software Engineer,Mansoura,31800.0
+8,Bachelor,Manager,Alexandria,31000.0
+19,Bachelor,Data Analyst,Mansoura,32000.0
+16,Bachelor,Manager,Giza,39500.0
+4,Bachelor,Accountant,Mansoura,13100.0
+14,Diploma,Accountant,Giza,21900.0
+15,Bachelor,Accountant,Cairo,26400.0
+7,Bachelor,Data Analyst,Giza,23600.0
+15,Bachelor,Software Engineer,Giza,34000.0
+18,Diploma,Manager,Alexandria,35600.0
+17,Master,Accountant,Giza,29800.0
+16,Bachelor,Accountant,Giza,26800.0
+13,Bachelor,Manager,Giza,35700.0
+5,Diploma,Data Analyst,Giza,17000.0
+16,Bachelor,Accountant,Alexandria,24800.0
+7,Bachelor,Manager,Giza,29600.0
+11,Bachelor,Data Analyst,Mansoura,24000.0
+6,Bachelor,Manager,Giza,28100.0
+6,Master,Manager,Mansoura,29700.0
+3,Master,Manager,Giza,31300.0
+20,Diploma,Data Analyst,Cairo,31000.0
+3,Diploma,Software Engineer,Cairo,20400.0
+1,Diploma,Manager,Mansoura,22400.0
+19,Bachelor,Accountant,Mansoura,27500.0
+11,Diploma,HR Specialist,Cairo,20000.0
+9,Master,Accountant,Alexandria,24800.0
+15,Master,Software Engineer,Alexandria,34000.0
+8,Master,Data Analyst,Cairo,28400.0
+2,Bachelor,HR Specialist,Giza,14900.0
+15,PhD,Data Analyst,Alexandria,33500.0
+3,Diploma,HR Specialist,Mansoura,11400.0
+11,Bachelor,Data Analyst,Mansoura,24400.0
+19,Bachelor,Data Analyst,Cairo,35600.0
+19,Master,Software Engineer,Cairo,38800.0
+7,Bachelor,Data Analyst,Giza,22900.0
+16,Master,Data Analyst,Cairo,33800.0
+12,Bachelor,Software Engineer,Alexandria,30400.0
+10,PhD,Software Engineer,Cairo,32500.0
+2,Bachelor,Manager,Cairo,28300.0
+7,Bachelor,Accountant,Cairo,21000.0
+13,PhD,Data Analyst,Giza,31200.0
+20,Bachelor,Accountant,Mansoura,30800.0
+0,Bachelor,Data Analyst,Cairo,20400.0
+15,Bachelor,HR Specialist,Mansoura,25000.0
+17,Diploma,Data Analyst,Giza,31900.0
+19,Bachelor,HR Specialist,Cairo,30200.0
+8,Bachelor,Data Analyst,Giza,21200.0
+2,Diploma,Manager,Alexandria,20500.0
+5,Master,Manager,Cairo,32400.0
+17,Bachelor,Data Analyst,Cairo,31400.0
+18,Bachelor,HR Specialist,Mansoura,24800.0
+13,Bachelor,Accountant,Alexandria,24100.0
+2,Bachelor,HR Specialist,Giza,15200.0
+2,Bachelor,Software Engineer,Mansoura,16600.0
+10,Master,Manager,Mansoura,32800.0
+12,Master,Data Analyst,Giza,32100.0
+0,Bachelor,HR Specialist,Alexandria,9900.0
+14,Bachelor,HR Specialist,Cairo,26900.0
+11,Bachelor,Manager,Giza,33700.0
+0,Bachelor,Accountant,Alexandria,13300.0
+2,Bachelor,HR Specialist,Cairo,16400.0
+9,Bachelor,HR Specialist,Mansoura,19200.0
+15,Bachelor,Accountant,Mansoura,25900.0
+17,Bachelor,Software Engineer,Giza,33100.0
+9,Bachelor,Manager,Giza,34300.0
+6,Bachelor,Accountant,Cairo,18100.0
+20,Diploma,Software Engineer,Alexandria,34900.0
+9,Bachelor,HR Specialist,Cairo,21500.0
+6,Bachelor,HR Specialist,Giza,18600.0
+9,Bachelor,HR Specialist,Alexandria,20100.0
+0,Bachelor,Manager,Alexandria,22200.0
+6,Bachelor,Data Analyst,Alexandria,18900.0
+10,Master,Manager,Cairo,37800.0
+19,Bachelor,HR Specialist,Mansoura,27400.0
+15,Master,HR Specialist,Alexandria,29200.0
+16,Master,Manager,Mansoura,38800.0
+11,Bachelor,HR Specialist,Giza,20300.0
+2,Bachelor,HR Specialist,Mansoura,13200.0
+8,Diploma,Data Analyst,Giza,21100.0
+20,Master,Software Engineer,Mansoura,38000.0
+0,Bachelor,Accountant,Cairo,13000.0
+18,Master,Data Analyst,Cairo,38200.0
+14,Bachelor,Software Engineer,Alexandria,29800.0
+5,Diploma,Data Analyst,Alexandria,17500.0
+16,Diploma,Accountant,Alexandria,25100.0
+17,Bachelor,HR Specialist,Giza,26200.0
+0,Bachelor,Data Analyst,Mansoura,14500.0
+2,Diploma,Manager,Giza,26700.0
+13,Bachelor,Software Engineer,Alexandria,29500.0
+20,Master,Manager,Mansoura,43100.0
+0,Bachelor,HR Specialist,Alexandria,7400.0
+13,Bachelor,HR Specialist,Alexandria,23100.0
+2,Diploma,Data Analyst,Mansoura,13300.0
+13,Master,HR Specialist,Mansoura,23000.0
+13,Bachelor,Data Analyst,Giza,29800.0
+1,Master,Manager,Giza,27400.0
+14,Bachelor,Accountant,Cairo,26300.0
+18,Bachelor,Data Analyst,Alexandria,31100.0
+18,Bachelor,Software Engineer,Mansoura,30300.0
+0,Bachelor,HR Specialist,Giza,10800.0
+5,Master,Manager,Giza,32900.0
+5,Bachelor,Accountant,Cairo,15300.0
+9,Bachelor,Manager,Giza,31500.0
+3,PhD,Software Engineer,Cairo,27100.0
+17,PhD,HR Specialist,Mansoura,32900.0
+16,Master,Software Engineer,Alexandria,36600.0
+16,Bachelor,HR Specialist,Cairo,26600.0
+4,Bachelor,Data Analyst,Cairo,22600.0
+0,Master,Manager,Mansoura,23400.0
+19,Bachelor,Manager,Mansoura,40600.0
+6,Diploma,Manager,Mansoura,23400.0
+13,Master,Data Analyst,Cairo,32800.0
+19,Bachelor,Data Analyst,Cairo,33500.0
+0,Bachelor,Accountant,Cairo,12500.0
+0,PhD,Manager,Mansoura,26700.0
+0,Bachelor,Data Analyst,Mansoura,14400.0
+3,Bachelor,Software Engineer,Mansoura,19000.0
+1,Bachelor,Accountant,Cairo,15700.0
+17,Bachelor,Software Engineer,Cairo,34400.0
+12,Diploma,Accountant,Mansoura,20700.0
+20,Master,Software Engineer,Mansoura,38200.0
+16,Master,HR Specialist,Alexandria,28300.0
+20,Bachelor,HR Specialist,Cairo,30300.0
+5,Bachelor,Accountant,Cairo,18700.0
+6,Master,Data Analyst,Cairo,25700.0
+17,Diploma,Software Engineer,Alexandria,34900.0
+5,Bachelor,Accountant,Mansoura,16900.0
+1,Bachelor,HR Specialist,Alexandria,13900.0
+14,Bachelor,Accountant,Giza,30700.0
+16,Bachelor,Data Analyst,Mansoura,29200.0
+20,Bachelor,Data Analyst,Cairo,35700.0
+19,Bachelor,Software Engineer,Mansoura,35200.0
+2,Bachelor,Accountant,Mansoura,11300.0
+16,Diploma,Software Engineer,Alexandria,30200.0
+17,Bachelor,Software Engineer,Mansoura,31500.0
+14,Bachelor,Software Engineer,Alexandria,32100.0
+17,Bachelor,Data Analyst,Giza,31500.0
+17,Diploma,Manager,Giza,38000.0
+9,Bachelor,Accountant,Mansoura,20700.0
+0,Bachelor,Software Engineer,Alexandria,19800.0
+9,Diploma,HR Specialist,Cairo,18900.0
+4,Master,HR Specialist,Mansoura,15100.0
+2,Bachelor,Manager,Cairo,28500.0
+2,Master,Data Analyst,Alexandria,21000.0
+14,PhD,Software Engineer,Cairo,35200.0
+10,Diploma,Software Engineer,Alexandria,25000.0
+11,Bachelor,Software Engineer,Giza,29600.0
+15,Master,Accountant,Giza,30700.0
+11,Bachelor,HR Specialist,Alexandria,22800.0
+13,Bachelor,HR Specialist,Mansoura,22100.0
+1,Bachelor,Manager,Giza,26300.0
+17,Diploma,Accountant,Mansoura,24400.0
+9,Bachelor,Data Analyst,Giza,23600.0
+3,PhD,Data Analyst,Cairo,24300.0
+17,PhD,HR Specialist,Cairo,33300.0
+15,Diploma,Data Analyst,Cairo,28400.0
+1,Bachelor,HR Specialist,Alexandria,9600.0
+4,Bachelor,HR Specialist,Alexandria,14500.0
+0,Master,HR Specialist,Giza,15100.0
+5,Diploma,Manager,Giza,26600.0
+2,Master,Data Analyst,Mansoura,17900.0
+14,Master,Manager,Alexandria,39300.0
+10,Diploma,Data Analyst,Cairo,22400.0
+20,Diploma,Accountant,Cairo,27600.0
+15,Master,Software Engineer,Giza,35000.0
+12,Bachelor,Manager,Giza,36400.0
+10,Bachelor,Data Analyst,Mansoura,25500.0
+1,Master,HR Specialist,Alexandria,16100.0
+1,Bachelor,Accountant,Mansoura,9700.0
+12,Bachelor,Manager,Alexandria,34000.0
+0,Bachelor,Data Analyst,Giza,16900.0
+0,Diploma,Manager,Alexandria,21800.0
+4,PhD,Data Analyst,Alexandria,24900.0
+18,Bachelor,HR Specialist,Alexandria,26300.0
+9,Bachelor,Manager,Cairo,33200.0
+14,Bachelor,Software Engineer,Alexandria,31700.0
+8,PhD,Software Engineer,Giza,32900.0
+3,Diploma,Manager,Mansoura,21500.0
+7,Master,HR Specialist,Mansoura,18300.0
+1,Bachelor,Manager,Alexandria,20300.0
+16,Master,Accountant,Mansoura,27000.0
+3,PhD,Manager,Alexandria,30400.0
+7,Master,HR Specialist,Cairo,20300.0
+20,Master,Data Analyst,Alexandria,36200.0
+12,Diploma,Software Engineer,Mansoura,25700.0
+9,Master,HR Specialist,Cairo,20200.0
+11,Bachelor,HR Specialist,Cairo,23200.0
+16,Bachelor,Manager,Giza,37500.0
+5,Master,HR Specialist,Mansoura,17700.0
+13,PhD,Software Engineer,Alexandria,33300.0
+18,Bachelor,Manager,Mansoura,38200.0
+12,Bachelor,Software Engineer,Mansoura,27400.0
+9,Bachelor,Data Analyst,Alexandria,24100.0
+3,Bachelor,Data Analyst,Alexandria,18400.0
+5,Bachelor,Software Engineer,Giza,23600.0
+19,Bachelor,Data Analyst,Cairo,31800.0
+11,Diploma,Data Analyst,Giza,22200.0
+6,Diploma,HR Specialist,Alexandria,14000.0
+8,Master,Software Engineer,Cairo,29700.0
+12,Bachelor,Software Engineer,Cairo,29900.0
+11,Master,Software Engineer,Cairo,33300.0
+14,Bachelor,HR Specialist,Alexandria,23700.0
+5,Diploma,Software Engineer,Mansoura,18100.0
+13,Bachelor,Software Engineer,Mansoura,28300.0
+9,Bachelor,HR Specialist,Giza,20900.0
+19,PhD,Manager,Alexandria,46100.0
+3,Bachelor,Data Analyst,Mansoura,19500.0
+3,Bachelor,Data Analyst,Alexandria,17200.0
+9,Master,Software Engineer,Giza,30000.0
+10,PhD,Data Analyst,Giza,31100.0
+14,Bachelor,Data Analyst,Alexandria,28100.0
+8,Diploma,Accountant,Giza,17900.0
+19,Bachelor,Manager,Mansoura,36800.0
+9,Diploma,Manager,Mansoura,27300.0
+2,Bachelor,HR Specialist,Cairo,13200.0
+2,Bachelor,Software Engineer,Alexandria,17700.0
+20,Master,HR Specialist,Giza,31800.0
+2,Bachelor,Accountant,Alexandria,12700.0
+19,Bachelor,Manager,Giza,42500.0
+5,Bachelor,HR Specialist,Giza,17900.0
+1,Master,Accountant,Giza,15500.0
+6,Bachelor,Accountant,Cairo,19000.0
+12,Master,Software Engineer,Mansoura,27500.0
+8,Master,Data Analyst,Cairo,26000.0
+16,Bachelor,Data Analyst,Giza,31500.0
+12,Diploma,Manager,Cairo,35000.0
+8,Bachelor,Data Analyst,Cairo,23100.0
+13,Bachelor,Software Engineer,Giza,32800.0
+20,Master,HR Specialist,Mansoura,28200.0
+8,Bachelor,Accountant,Mansoura,16300.0
+3,Master,Manager,Giza,30800.0
+8,Bachelor,Manager,Alexandria,33200.0
+17,Bachelor,Software Engineer,Mansoura,33000.0
+4,Bachelor,Accountant,Cairo,17500.0
+19,Bachelor,HR Specialist,Mansoura,23800.0
+12,Bachelor,Manager,Cairo,32800.0
+12,Bachelor,Software Engineer,Cairo,31000.0
+6,Bachelor,Accountant,Giza,18400.0
+19,Bachelor,Data Analyst,Cairo,32400.0
+0,Bachelor,Software Engineer,Mansoura,17100.0
+6,Master,Data Analyst,Mansoura,22100.0
+8,Bachelor,Manager,Giza,33100.0
+10,Diploma,HR Specialist,Mansoura,17200.0
+9,Bachelor,Accountant,Mansoura,20900.0
+3,Bachelor,HR Specialist,Mansoura,12700.0
+4,Bachelor,Software Engineer,Mansoura,20400.0
+2,Bachelor,Software Engineer,Alexandria,21900.0
+12,PhD,Manager,Cairo,39300.0
+7,Bachelor,Data Analyst,Mansoura,24500.0
+11,Bachelor,HR Specialist,Alexandria,22000.0
+12,Bachelor,Data Analyst,Mansoura,25400.0
+14,Diploma,HR Specialist,Mansoura,21400.0
+11,Bachelor,Software Engineer,Cairo,32700.0
+13,Bachelor,Software Engineer,Giza,32400.0
+12,Bachelor,Manager,Cairo,33400.0
+13,Diploma,Accountant,Cairo,25800.0
+12,PhD,Accountant,Mansoura,26300.0
+6,Bachelor,HR Specialist,Mansoura,15600.0
+5,Master,Data Analyst,Mansoura,19100.0
+16,Bachelor,Data Analyst,Mansoura,29200.0
+7,Diploma,Software Engineer,Alexandria,21800.0
+11,Master,Software Engineer,Alexandria,31100.0
+4,Bachelor,HR Specialist,Mansoura,13200.0
+9,Master,Accountant,Alexandria,26000.0
+11,Bachelor,Data Analyst,Alexandria,28400.0
+13,Bachelor,Accountant,Cairo,25800.0
+11,Master,HR Specialist,Alexandria,24000.0
+7,Bachelor,Manager,Mansoura,27700.0
+20,Bachelor,Software Engineer,Alexandria,38200.0
+10,Bachelor,Data Analyst,Giza,25000.0
