@@ -4,7 +4,7 @@
 A regression model that predicts an employee's salary from years of experience,
 education level, job title and location, with a Streamlit interface.
 
-##Demo
+## Demo
 https://salaryprediction-rmxyxj8psvgbdfhj7um94l.streamlit.app/
 
 ## Used dataset
